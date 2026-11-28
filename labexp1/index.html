@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hospital services, doctors and patient appointment booking.">
+    <title>HealthCare | Hospital Appointment Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container">
+            <h1>HealthCare Hospital</h1>
+            <p>Your Health, Our Priority</p>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <div class="container nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#doctors">Doctors</a>
+            <a href="#appointment">Appointments</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Welcome to HealthCare Hospital</h2>
+                <p>
+                    Providing quality healthcare services
+                    with experienced doctors and modern facilities.
+                </p>
+                <a href="#appointment" class="btn">
+                    Book an Appointment
+                </a>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="container section">
+            <h2>Our Hospital Services</h2>
+
+            <div class="card-container">
+
+                <article class="card">
+                    <h3>Cardiology</h3>
+                    <p>Heart health checkups and cardiac care.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Neurology</h3>
+                    <p>Diagnosis and treatment of neurological conditions.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Orthopedics</h3>
+                    <p>Bone, joint and muscle healthcare services.</p>
+                </article>
+
+                <article class="card">
+                    <h3>General Medicine</h3>
+                    <p>General consultations and health checkups.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Doctors -->
+        <section id="doctors" class="section doctors-section">
+            <div class="container">
+                <h2>Our Doctors</h2>
+
+                <div class="card-container">
+
+                    <article class="card">
+                        <h3>Dr. Ananya Sharma</h3>
+                        <p>Cardiologist</p>
+                        <p>10 years of experience</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Dr. Rahul Verma</h3>
+                        <p>Neurologist</p>
+                        <p>8 years of experience</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Dr. Priya Reddy</h3>
+                        <p>Orthopedic Specialist</p>
+                        <p>12 years of experience</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Form -->
+        <section id="appointment" class="container section">
+
+            <h2>Book a Patient Appointment</h2>
+
+            <p class="form-description">
+                Fill in the details below to request an appointment.
+                Fields marked with * are required.
+            </p>
+
+            <form id="appointment-form">
+
+                <div class="form-group">
+                    <label for="patient-name">
+                        Patient Full Name *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="patient-name"
+                        name="patientName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                        minlength="3">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">
+                        Email Address *
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        autocomplete="email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">
+                        Phone Number *
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="10-digit mobile number"
+                        autocomplete="tel"
+                        pattern="[0-9]{10}"
+                        inputmode="numeric"
+                        aria-describedby="phone-help"
+                        required>
+
+                    <small id="phone-help">
+                        Enter a valid 10-digit mobile number.
+                    </small>
+                </div>
+
+                <div class="form-group">
+                    <label for="department">
+                        Select Department *
+                    </label>
+
+                    <select id="department" name="department" required>
+                        <option value="">Choose a department</option>
+                        <option value="Cardiology">Cardiology</option>
+                        <option value="Neurology">Neurology</option>
+                        <option value="Orthopedics">Orthopedics</option>
+                        <option value="General Medicine">General Medicine</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="doctor">
+                        Preferred Doctor
+                    </label>
+
+                    <select id="doctor" name="doctor">
+                        <option value="">Select a doctor</option>
+                        <option value="Dr. Ananya Sharma">Dr. Ananya Sharma</option>
+                        <option value="Dr. Rahul Verma">Dr. Rahul Verma</option>
+                        <option value="Dr. Priya Reddy">Dr. Priya Reddy</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="appointment-date">
+                        Appointment Date *
+                    </label>
+
+                    <input
+                        type="date"
+                        id="appointment-date"
+                        name="appointmentDate"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">
+                        Reason for Appointment
+                    </label>
+
+                    <textarea
+                        id="reason"
+                        name="reason"
+                        rows="4"
+                        placeholder="Enter your reason for consultation"></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    Submit Appointment
+                </button>
+
+                <p id="form-message" role="status" aria-live="polite"></p>
+
+            </form>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <address>
+                    HealthCare Hospital<br>
+                    Main Road, Vijayawada, Andhra Pradesh<br>
+                    Phone: +91 9876543210<br>
+                    Email: info@healthcare.example
+                </address>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 HealthCare Hospital.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

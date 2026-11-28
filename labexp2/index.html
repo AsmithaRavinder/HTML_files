@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="University Student Activity Portal to explore events and register for activities.">
+
+    <meta name="author" content="University Student">
+
+    <title>CampusConnect | Student Activity Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+
+            <div class="logo">
+                <span class="logo-icon">C</span>
+                <h1>CampusConnect</h1>
+            </div>
+
+            <p>University Student Activity Portal</p>
+
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav aria-label="Main navigation">
+        <div class="container nav-links">
+
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#activities">Activities</a>
+            <a href="#registration">Register</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+
+            <div class="container">
+
+                <h2>Discover. Participate. Grow.</h2>
+
+                <p>
+                    Explore exciting campus events, join student clubs
+                    and make your university experience memorable.
+                </p>
+
+                <a href="#events" class="btn">
+                    Explore Events
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- EVENTS SECTION -->
+        <section id="events" class="container section">
+
+            <h2>Upcoming Events</h2>
+
+            <div class="event-grid">
+
+                <article class="event-card">
+
+                    <div class="event-date">
+                        05 DEC 2026
+                    </div>
+
+                    <h3>Technical Fest</h3>
+
+                    <p>
+                        Participate in coding competitions,
+                        technical quizzes and project exhibitions.
+                    </p>
+
+                    <span class="category">Technology</span>
+
+                </article>
+
+                <article class="event-card">
+
+                    <div class="event-date">
+                        10 DEC 2026
+                    </div>
+
+                    <h3>Cultural Fest</h3>
+
+                    <p>
+                        Celebrate creativity through dance,
+                        music, art and cultural performances.
+                    </p>
+
+                    <span class="category">Cultural</span>
+
+                </article>
+
+                <article class="event-card">
+
+                    <div class="event-date">
+                        15 DEC 2026
+                    </div>
+
+                    <h3>Sports Meet</h3>
+
+                    <p>
+                        Take part in exciting indoor and
+                        outdoor sports competitions.
+                    </p>
+
+                    <span class="category">Sports</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ACTIVITIES SECTION -->
+        <section id="activities" class="activities section">
+
+            <div class="container">
+
+                <h2>Explore Campus Activities</h2>
+
+                <div class="activity-grid">
+
+                    <article class="activity-card">
+                        <h3>Technical Clubs</h3>
+                        <p>
+                            Learn programming, robotics,
+                            innovation and new technologies.
+                        </p>
+                    </article>
+
+                    <article class="activity-card">
+                        <h3>Cultural Clubs</h3>
+                        <p>
+                            Express your creativity through
+                            music, dance, drama and art.
+                        </p>
+                    </article>
+
+                    <article class="activity-card">
+                        <h3>Sports Clubs</h3>
+                        <p>
+                            Participate in team sports,
+                            competitions and fitness activities.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- REGISTRATION SECTION -->
+        <section id="registration" class="container section">
+
+            <h2>Student Event Registration</h2>
+
+            <p class="form-info">
+                Fill in the details below to register for a campus activity.
+                Fields marked with * are mandatory.
+            </p>
+
+            <form id="registration-form">
+
+                <!-- TEXT INPUT -->
+                <div class="form-group">
+
+                    <label for="student-name">
+                        Student Full Name *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="student-name"
+                        name="studentName"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required
+                        minlength="3">
+
+                </div>
+
+                <!-- EMAIL INPUT -->
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address *
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="student@example.com"
+                        autocomplete="email"
+                        required>
+
+                </div>
+
+                <!-- PHONE INPUT -->
+                <div class="form-group">
+
+                    <label for="phone">
+                        Phone Number *
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter 10-digit phone number"
+                        pattern="[0-9]{10}"
+                        inputmode="numeric"
+                        aria-describedby="phone-help"
+                        required>
+
+                    <small id="phone-help">
+                        Enter a valid 10-digit phone number.
+                    </small>
+
+                </div>
+
+                <!-- DROPDOWN -->
+                <div class="form-group">
+
+                    <label for="department">
+                        Department *
+                    </label>
+
+                    <select id="department" name="department" required>
+
+                        <option value="">Select Department</option>
+                        <option value="CSE">Computer Science</option>
+                        <option value="ECE">Electronics</option>
+                        <option value="EEE">Electrical Engineering</option>
+                        <option value="MECH">Mechanical Engineering</option>
+                        <option value="CIVIL">Civil Engineering</option>
+
+                    </select>
+
+                </div>
+
+                <!-- RADIO BUTTONS -->
+                <fieldset class="form-group">
+
+                    <legend>Year of Study *</legend>
+
+                    <div class="choice">
+                        <input type="radio" id="year1"
+                            name="year" value="First Year" required>
+                        <label for="year1">First Year</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="radio" id="year2"
+                            name="year" value="Second Year">
+                        <label for="year2">Second Year</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="radio" id="year3"
+                            name="year" value="Third Year">
+                        <label for="year3">Third Year</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="radio" id="year4"
+                            name="year" value="Fourth Year">
+                        <label for="year4">Fourth Year</label>
+                    </div>
+
+                </fieldset>
+
+                <!-- CHECKBOXES -->
+                <fieldset class="form-group">
+
+                    <legend>Select Your Interests *</legend>
+
+                    <div class="choice">
+                        <input type="checkbox" id="tech"
+                            name="interests" value="Technology">
+                        <label for="tech">Technology</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="checkbox" id="sports"
+                            name="interests" value="Sports">
+                        <label for="sports">Sports</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="checkbox" id="cultural"
+                            name="interests" value="Cultural">
+                        <label for="cultural">Cultural Activities</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="checkbox" id="arts"
+                            name="interests" value="Arts">
+                        <label for="arts">Arts and Creativity</label>
+                    </div>
+
+                    <small>Select at least one interest.</small>
+
+                </fieldset>
+
+                <!-- EVENT DROPDOWN -->
+                <div class="form-group">
+
+                    <label for="event">
+                        Select Event *
+                    </label>
+
+                    <select id="event" name="event" required>
+
+                        <option value="">Choose an event</option>
+                        <option value="Technical Fest">Technical Fest</option>
+                        <option value="Cultural Fest">Cultural Fest</option>
+                        <option value="Sports Meet">Sports Meet</option>
+
+                    </select>
+
+                </div>
+
+                <!-- TEXTAREA -->
+                <div class="form-group">
+
+                    <label for="comments">
+                        Additional Comments
+                    </label>
+
+                    <textarea
+                        id="comments"
+                        name="comments"
+                        rows="4"
+                        placeholder="Tell us about your interests or suggestions">
+                    </textarea>
+
+                </div>
+
+                <!-- TERMS -->
+                <div class="choice terms">
+
+                    <input type="checkbox"
+                        id="terms"
+                        name="terms"
+                        required>
+
+                    <label for="terms">
+                        I confirm that the information provided is correct. *
+                    </label>
+
+                </div>
+
+                <!-- SUBMIT -->
+                <button type="submit" class="btn">
+                    Register Now
+                </button>
+
+                <p id="form-message"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+            </form>
+
+        </section>
+
+        <!-- ASIDE -->
+        <aside class="notice container">
+
+            <h2>Important Notice</h2>
+
+            <p>
+                Students are encouraged to register early.
+                Event schedules and participation details
+                will be shared through the university portal.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <p>CampusConnect | Student Activity Management Portal</p>
+
+        <p>Contact: campusconnect@example.com</p>
+
+        <p>&copy; 2026 University. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
