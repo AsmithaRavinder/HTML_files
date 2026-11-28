@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover restaurants and order delicious food online.">
+    <title>Foodie - Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="header">
+        <div class="navbar">
+            <a href="#" class="logo">Foodie<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#restaurants">Restaurants</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <a href="#restaurants" class="nav-button">Explore Food</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tagline">GOOD FOOD, GOOD MOOD</p>
+                <h1>Discover the best food near you!</h1>
+                <p>
+                    Explore amazing restaurants and enjoy your
+                    favourite meals delivered fresh.
+                </p>
+                <a href="#restaurants" class="primary-button">
+                    Explore Restaurants
+                </a>
+            </div>
+
+            <div class="hero-image" aria-label="Delicious food illustration">
+                🍔 🍕 🍟
+            </div>
+        </section>
+
+        <!-- Food Categories -->
+        <section class="categories section" id="categories">
+            <div class="section-heading">
+                <p class="tagline">EXPLORE</p>
+                <h2>Popular Categories</h2>
+            </div>
+
+            <div class="category-list">
+                <article class="category-card">
+                    <span>🍕</span>
+                    <h3>Pizza</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>🍔</span>
+                    <h3>Burgers</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>🍜</span>
+                    <h3>Noodles</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>🍰</span>
+                    <h3>Desserts</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>🥗</span>
+                    <h3>Healthy</h3>
+                </article>
+
+                <article class="category-card">
+                    <span>🍛</span>
+                    <h3>Indian</h3>
+                </article>
+            </div>
+        </section>
+
+        <!-- Restaurant Listings -->
+        <section class="restaurants section" id="restaurants">
+            <div class="section-heading">
+                <p class="tagline">OUR COLLECTION</p>
+                <h2>Popular Restaurants</h2>
+                <p>Find your next favourite meal.</p>
+            </div>
+
+            <div class="restaurant-grid">
+
+                <article class="restaurant-card">
+                    <div class="food-image pizza">🍕</div>
+                    <div class="restaurant-info">
+                        <span class="rating">⭐ 4.8</span>
+                        <h3>Pizza Paradise</h3>
+                        <p>Italian • Pizza • Fast Food</p>
+                        <div class="card-bottom">
+                            <span>₹200 onwards</span>
+                            <a href="#home">Explore</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="food-image burger">🍔</div>
+                    <div class="restaurant-info">
+                        <span class="rating">⭐ 4.6</span>
+                        <h3>Burger House</h3>
+                        <p>Burgers • Snacks • Beverages</p>
+                        <div class="card-bottom">
+                            <span>₹150 onwards</span>
+                            <a href="#home">Explore</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="food-image biryani">🍛</div>
+                    <div class="restaurant-info">
+                        <span class="rating">⭐ 4.9</span>
+                        <h3>Spice Garden</h3>
+                        <p>Indian • Biryani • Meals</p>
+                        <div class="card-bottom">
+                            <span>₹180 onwards</span>
+                            <a href="#home">Explore</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="food-image noodles">🍜</div>
+                    <div class="restaurant-info">
+                        <span class="rating">⭐ 4.5</span>
+                        <h3>Asian Kitchen</h3>
+                        <p>Chinese • Noodles • Momos</p>
+                        <div class="card-bottom">
+                            <span>₹160 onwards</span>
+                            <a href="#home">Explore</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="food-image dessert">🍰</div>
+                    <div class="restaurant-info">
+                        <span class="rating">⭐ 4.7</span>
+                        <h3>Sweet Treats</h3>
+                        <p>Desserts • Cakes • Ice Cream</p>
+                        <div class="card-bottom">
+                            <span>₹120 onwards</span>
+                            <a href="#home">Explore</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="restaurant-card">
+                    <div class="food-image healthy">🥗</div>
+                    <div class="restaurant-info">
+                        <span class="rating">⭐ 4.4</span>
+                        <h3>Green Bowl</h3>
+                        <p>Healthy • Salads • Fresh Food</p>
+                        <div class="card-bottom">
+                            <span>₹140 onwards</span>
+                            <a href="#home">Explore</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <h2>Food brings people together.</h2>
+            <p>
+                Foodie helps you discover restaurants, explore
+                different cuisines and find meals you love.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Foodie. All rights reserved.</p>
+        <p>Made with ❤️ for food lovers.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
