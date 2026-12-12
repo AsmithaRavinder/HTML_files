@@ -1,0 +1,37 @@
+<html>
+<head>
+</head>
+
+<br/>
+<label>a: </label><input type="text" id="id1"   >
+<label>b: </label><input type="text" id="id2"   >
+<br/>
+<br/>
+<button onclick="fun('+')">Add(+)</button>
+<button onclick="fun('-')">Sub(-)</button>
+<button onclick="fun('*')">Mul(*)</button>
+<button onclick="fun('/')">Div(/)</button>
+<button onclick="fun('%')">Rem(%)</button>
+<p>Result: <strong id="res"></strong></p>
+<script>
+function fun(operator)
+{
+let a=parseFloat(document.getElemtById("id1").value);
+let b=parseFloat(document.getElemtById("id2").value);
+let c;
+if(isNan(a)||isNaN(b))
+{
+c="Provide a Number";
+}
+else{
+switch(operator)
+{
+case '+': c=a+b; break;
+case '-': c=a-b; break;
+case '*': c=a*b; break;
+case '/': b!==0?c=a/b:"divide by zero"; break;
+case '%': c=a%b; break;
+}
+
+document.getElementById("res").innerHTML=c;
+}

@@ -1,0 +1,86 @@
+
+<html>
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+
+    <div class="calculator">
+
+        <input type="text" id="id1" value="0" readonly>
+
+        <div class="buttons">
+
+            <button onclick="clearValue()">C</button>
+            <button onclick="deleteLast()">Back</button>
+            <button onclick="appendValue('+')">+</button>
+            <button onclick="appendValue('-')">-</button>
+
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('*')">*</button>
+            <button onclick="appendValue('3')">3</button>
+            <button onclick="appendValue('4')">4</button>
+
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('/')">/</button>
+            <button onclick="appendValue('6')">6</button>
+            <button onclick="appendValue('7')">7</button>
+
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button onclick="appendValue('.')">.</button>
+            <button onclick="appendValue('%')">%</button>
+
+            <button onclick="CalculateValue()">=</button>
+
+        </div>
+    </div>
+
+    <script>
+
+        const display = document.getElementById("id1");
+
+        function clearValue() {
+            display.value = "0";
+        }
+
+        function deleteLast() {
+            if (display.value.length === 1) {
+                display.value = "0";
+            } else {
+                display.value = display.value.slice(0, -1);
+            }
+        }
+
+        function appendValue(value) {
+
+            if (display.value === "0") {
+                display.value = value;
+            } else {
+                display.value += value;
+            }
+
+        }
+
+        function CalculateValue() {
+
+            try {
+
+                if (display.value === "0") {
+                    display.value = "0";
+                } else {
+                    display.value = eval(display.value);
+                }
+
+            } catch(error) {
+
+                display.value = "Error";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
